@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Génesis Montenegro  — PhD (CIFRE)</title>
+    <meta name="description" content="Personal page" />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+
+  <body>
+    <header class="container header">
+      <div class="profile">
+        <img class="avatar" src="assets/profile.jpg" alt="Profile photo of Génesis Montenegro Uribe" onerror="this.src='assets/profile-placeholder.png';" />
+        <div>
+          <h1>Génesis Montenegro Uribe</h1>
+          <p class="subtitle">PhD Student (CIFRE) INRIA | Berger Levrault</p>
+          <div class="links">
+            <a class="btn" href="https://www.linkedin.com/in/genesis-montenegro/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="btn" href="https://github.com/gmontenegrou" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn" href="https://gmontenegrou.github.io" target="_blank" rel="noreferrer">Website</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Thesis</h2>
+        <p class="thesis-title">
+          From raw corpus to lexical-semantic graph: a methodological framework for industrial, agile and high-performance GraphRAG
+        </p>
+        <div>
+            <span class="label">Supervisors</span>
+            <div>
+              <a href="https://www-sop.inria.fr/members/Fabien.Gandon/" target="_blank" rel="noreferrer">Fabien Gandon</a> ·
+              <a href="https://webusers.i3s.unice.fr/~faron/" target="_blank" rel="noreferrer">Catherine Faron</a> ·
+              <a href="https://www.linkedin.com/in/mokhtar-boumedyen-billami-997b38239/" target="_blank" rel="noreferrer">Mokhtar Billami</a> ·
+              <a href="https://pmonnin.github.io/" target="_blank" rel="noreferrer">Pierre Monnin</a>
+            </div>
+          </div>
+
+      <section class="card">
+        <h2>Teams / Affiliations</h2>
+        <ul>
+            <li>
+                <strong>
+                  <a href="https://team.inria.fr/wimmics/team/team-members/" target="_blank" rel="noreferrer">
+                    WIMMICS
+                  </a>
+                </strong>
+                — Inria / Université Côte d’Azur
+            </li>
+            <li>
+                <strong>
+                    <a href="https://www.research-bl.com/" target="_blank" rel="noreferrer">
+                    DRIT
+                    </a>
+                </strong> — Berger-Levrault
+            </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Keywords</h2>
+        <div class="tags">
+          <span class="tag">Knowledge Graphs</span>
+          <span class="tag">GraphRAG</span>
+          <span class="tag">Semantic Web</span>
+          <span class="tag">Retrieval-Augmented Generation</span>
+          <span class="tag">LLMs</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Abstract (EN)</h2>
+        <p>
+          This project focuses on enhancing access to technical and regulatory knowledge through the integration of Large Language Models (LLMs)
+          and Knowledge Graphs (KGs). In industrial contexts, professionals in domains such as maintenance, legal compliance, and public administration
+          rely on vast and complex documentation. Current information retrieval methods face limitations in scalability, contextual accuracy, and knowledge
+          traceability. The project explores a hybrid approach based on GraphRAG (Retrieval-Augmented Generation with Knowledge Graphs), aiming to combine
+          the generative capabilities of LLMs with the structured, semantically rich representation of domain knowledge provided by KGs. The objective is to
+          automatically extract and organize relevant knowledge from heterogeneous sources (regulations, procedures, tickets, technical documentation) and
+          leverage this structure to support question-answering and decision-making systems. The scientific goals include: (1) dynamic construction and
+          updating of domain-specific knowledge graphs; (2) scalable information retrieval and response generation; (3) semantic reliability and
+          user-personalized outputs; (4) transparent reasoning and multi-source synthesis; and (5) evaluation of the KG's contribution to response quality.
+          This research builds on recent advances in hybrid architectures, and addresses key challenges in graph construction, semantic alignment, and system
+          evaluation. By enabling more contextual, accurate, and explainable interactions with knowledge systems, the project contributes to the modernization
+          of information access in knowledge-intensive industries and advances the field of knowledge-based AI in real-world operational settings.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Contact</h2>
+        <p>
+          You can reach me via <a href="https://www.linkedin.com/in/genesis-montenegro/" target="_blank" rel="noreferrer">LinkedIn</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Curriculum Vitae</h2>
+        <p>
+          You can download my full academic CV here:
+        </p>
+        <a class="btn" href="assets/Genesis_Montenegro_CV.pdf" target="_blank">
+          Download CV (PDF)
+        </a>
+      </section>
+
+      <footer class="footer">
+        <p>© <span id="year"></span> Génesis Montenegro Uribe</p>
+      </footer>
+    </main>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
